@@ -1,0 +1,19 @@
+# semantic-search-streaming-python
+
+> Python architecture example for semantic search across streaming clips
+
+## What this repository proves
+
+User outcome: Shows a typed ingestion, vector retrieval, and creator delivery decision in one runnable service.
+Use case: media semantic search
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `test_media_search.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
